@@ -12,6 +12,7 @@ import LoveLetterModal from "@/components/LoveLetterModal";
 import AsciiGallery from "@/components/AsciiGallery";
 import ImageToAscii from "@/components/ImageToAscii";
 import SpotifyCard from "@/components/SpotifyCard";
+import LdrPhotoGallery from "@/components/LdrPhotoGallery";
 import PasswordGate from "@/components/PasswordGate";
 import { Heart, Sparkles, Plane, Terminal } from "lucide-react";
 
@@ -123,7 +124,12 @@ export default function Home() {
             <SpotifyCard />
           </section>
 
-          {/* 6. PHOTO TO ASCII CONVERTER */}
+          {/* 6. LDR PHOTO GALLERY: UMAR & CINDI */}
+          <section>
+            <LdrPhotoGallery />
+          </section>
+
+          {/* 7. PHOTO TO ASCII CONVERTER */}
           <section>
             <ImageToAscii />
           </section>
