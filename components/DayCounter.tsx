@@ -52,10 +52,10 @@ export default function DayCounter() {
             MENSIV METRICS & TIME ELAPSED
           </h3>
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-xs bg-rose-500/20 text-rose-300 border border-rose-500/40 px-3 py-1 rounded-full font-mono font-semibold animate-pulse flex items-center gap-1.5">
-            <Heart className="w-3.5 h-3.5 fill-rose-400 text-rose-400" />
-            PACARAN SEJAK 5 NOVEMBER 2026 • {elapsed.days} HARI BERSAMA
+        <div className="flex items-center">
+          <span className="text-[11px] sm:text-xs bg-rose-500/20 text-rose-300 border border-rose-500/40 px-3 py-1.5 rounded-full font-mono font-semibold animate-pulse flex items-center justify-center gap-1.5 text-center leading-snug">
+            <Heart className="w-3.5 h-3.5 fill-rose-400 text-rose-400 shrink-0" />
+            <span>PACARAN SEJAK 5 NOV 2026 • {elapsed.days} HARI</span>
           </span>
         </div>
       </div>

@@ -202,15 +202,15 @@ export default function AudioPlayer() {
       />
 
       {/* Floating Retro Cyber Romantic Music Bar (Continuous Play Mode) */}
-      <div className="fixed bottom-4 right-4 z-50 bg-slate-900/95 backdrop-blur-md border-2 border-rose-500/50 hover:border-rose-400 rounded-2xl p-3 sm:px-4 sm:py-3 shadow-[0_0_30px_rgba(244,63,94,0.35)] flex items-center gap-2.5 sm:gap-3 text-xs sm:text-sm font-mono transition-all duration-300">
+      <div className="fixed bottom-3 left-3 right-3 sm:left-auto sm:bottom-4 sm:right-4 z-50 bg-slate-900/95 backdrop-blur-md border border-rose-500/50 hover:border-rose-400 rounded-2xl p-2.5 px-3 sm:px-4 sm:py-3 shadow-[0_0_25px_rgba(244,63,94,0.35)] flex items-center justify-between sm:justify-start gap-2.5 sm:gap-3 text-xs sm:text-sm font-mono transition-all duration-300">
         
         {/* Continuous Playing Icon Badge (Always Playing / Non-stop) */}
         <button
           onClick={ensurePlay}
-          className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 bg-rose-500 text-white shadow-[0_0_20px_rgba(244,63,94,0.9)] animate-pulse transition-transform hover:scale-105 cursor-pointer"
+          className="w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center shrink-0 bg-rose-500 text-white shadow-[0_0_16px_rgba(244,63,94,0.9)] animate-pulse transition-transform hover:scale-105 cursor-pointer"
           title="Lagu berputar non-stop untuk Umay & Cindi"
         >
-          <Disc className="w-6 h-6 animate-spin" />
+          <Disc className="w-5 h-5 sm:w-6 sm:h-6 animate-spin" />
         </button>
 
         {/* Previous Track Button (if playlist has multiple songs) */}
@@ -225,7 +225,7 @@ export default function AudioPlayer() {
         )}
 
         {/* Track Info & Progress */}
-        <div className="flex flex-col min-w-[170px] max-w-[210px] sm:max-w-[270px]">
+        <div className="flex flex-col flex-1 min-w-0 sm:min-w-[180px] sm:max-w-[270px]">
           <div className="flex items-center justify-between gap-1.5">
             <span className="font-semibold text-rose-200 truncate">
               {currentTrack.title}

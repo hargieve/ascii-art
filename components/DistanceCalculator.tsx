@@ -174,7 +174,7 @@ export default function DistanceCalculator() {
           <span>VIRTUAL LOVE FLIGHT PATH</span>
         </div>
         
-        <pre className="text-rose-400 text-xs sm:text-sm font-bold tracking-widest inline-block py-2">
+        <pre className="text-rose-400 text-[clamp(8px,2.3vw,14px)] font-bold tracking-wider sm:tracking-widest inline-block py-2 whitespace-nowrap">
           {`[ ${umayCity.toUpperCase()} ] ${renderAsciiBridge()} [ ${cindiCity.toUpperCase()} ]`}
         </pre>
 

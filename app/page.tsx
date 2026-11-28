@@ -40,36 +40,37 @@ export default function Home() {
         <AudioPlayer />
 
         {/* Retro Navigation Header */}
-        <header className="w-full max-w-5xl px-4 py-4 sm:py-6 flex items-center justify-between border-b border-slate-800/80 z-10 backdrop-blur-sm">
-          <div className="flex items-center gap-2">
-            <Terminal className="w-5 h-5 text-rose-500 animate-pulse" />
-            <span className="font-mono text-xs sm:text-sm font-bold tracking-wider text-white">
+        <header className="w-full max-w-5xl px-4 pr-20 sm:pr-4 py-4 sm:py-6 flex items-center justify-between gap-2 border-b border-slate-800/80 z-10 backdrop-blur-sm">
+          <div className="flex items-center gap-2 min-w-0">
+            <Terminal className="w-4 h-4 sm:w-5 sm:h-5 text-rose-500 animate-pulse shrink-0" />
+            <span className="font-mono text-[11px] sm:text-sm font-bold tracking-wider text-white truncate">
               UMAY & CINDI <span className="text-rose-400">♥</span> ARCHIVE
             </span>
           </div>
 
-          <div className="flex items-center gap-2">
-            <span className="text-[10px] sm:text-xs font-mono bg-rose-950/80 text-rose-300 border border-rose-500/30 px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
-              <Plane className="w-3 h-3 text-cyan-400" />
-              LDR CONNECTION: STABLE
+          <div className="flex items-center gap-2 shrink-0">
+            <span className="text-[10px] sm:text-xs font-mono bg-rose-950/80 text-rose-300 border border-rose-500/30 px-2.5 sm:px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+              <Plane className="w-3 h-3 text-cyan-400 shrink-0" />
+              <span className="hidden sm:inline">LDR CONNECTION: STABLE</span>
+              <span className="sm:hidden">LDR: STABLE</span>
             </span>
           </div>
         </header>
 
         {/* Main Content Container */}
-        <main className="w-full max-w-5xl px-4 sm:px-6 mt-6 sm:mt-10 flex flex-col gap-8 sm:gap-10 z-10">
+        <main className="w-full max-w-5xl px-4 sm:px-6 mt-6 sm:mt-10 flex flex-col gap-7 sm:gap-10 z-10">
           
           {/* HERO SECTION */}
-          <section className="text-center flex flex-col items-center">
+          <section className="text-center flex flex-col items-center w-full">
             {/* ASCII Banner */}
-            <div className="w-full overflow-x-auto text-center py-2 no-scrollbar">
-              <pre className="text-rose-500 font-mono text-[9px] sm:text-xs md:text-sm leading-tight inline-block font-extrabold select-none text-glow-pink">
+            <div className="w-full overflow-x-auto text-center py-1.5 no-scrollbar">
+              <pre className="text-rose-500 font-mono text-[clamp(7.5px,2.3vw,14px)] leading-tight inline-block font-extrabold select-none text-glow-pink">
                 {ASCII_HERO_TITLE}
               </pre>
             </div>
 
-            <div className="w-full overflow-x-auto text-center py-1 no-scrollbar mt-1">
-              <pre className="text-cyan-400 font-mono text-[8px] sm:text-[10px] md:text-xs leading-tight inline-block font-bold select-none text-glow-cyan">
+            <div className="w-full overflow-x-auto text-center py-1 no-scrollbar mt-0.5">
+              <pre className="text-cyan-400 font-mono text-[clamp(5.2px,1.72vw,12px)] leading-tight inline-block font-bold select-none text-glow-cyan">
                 {ASCII_1_MONTH_BANNER}
               </pre>
             </div>

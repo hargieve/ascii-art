@@ -89,10 +89,10 @@ export default function PasswordGate({ children }: PasswordGateProps) {
     return (
       <>
         {/* Discreet lock button on top right of page */}
-        <div className="fixed top-4 right-4 z-40">
+        <div className="fixed top-3.5 right-3 sm:top-5 sm:right-4 z-40">
           <button
             onClick={handleLockAgain}
-            className="bg-slate-900/80 hover:bg-slate-800 text-slate-400 hover:text-rose-300 border border-slate-800 px-2.5 py-1 rounded-lg text-[10px] font-mono flex items-center gap-1 transition-colors cursor-pointer"
+            className="bg-slate-900/90 hover:bg-slate-800 text-slate-400 hover:text-rose-300 border border-slate-800 px-2.5 py-1 rounded-full text-[10px] font-mono flex items-center gap-1 transition-colors cursor-pointer backdrop-blur-sm"
             title="Kunci kembali website"
           >
             <Lock className="w-3 h-3 text-rose-400" />

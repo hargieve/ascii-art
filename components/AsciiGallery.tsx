@@ -167,7 +167,7 @@ export default function AsciiGallery() {
           {/* Subtle Scanline Overlay */}
           <div className="absolute inset-0 pointer-events-none scanline opacity-30" />
 
-          <pre className="font-mono text-[10px] sm:text-xs md:text-sm leading-snug whitespace-pre tracking-normal select-all">
+          <pre className="font-mono text-[clamp(6.2px,1.85vw,14px)] leading-snug whitespace-pre tracking-normal select-all">
             {currentScene.art}
           </pre>
         </div>
